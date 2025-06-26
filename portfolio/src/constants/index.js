@@ -10,27 +10,27 @@ export const ABOUT_TEXT = `I am a dedicated and versatile full stack developer w
 
 
 export const PROJECTS = [
-  {
-    title: "E-Commerce Website",
-    image: project1,
-    description:
-      "A fully functional e-commerce website with features like product listing, shopping cart, and user authentication.",
-    technologies: ["HTML", "CSS"],
-  },
+  // {
+  //   title: "E-Commerce Website",
+  //   image: project1,
+  //   description:
+  //     "A fully functional e-commerce website with features like product listing, shopping cart, and user authentication.",
+  //   technologies: ["React.js, Node.js, Express.js, MongoDB"],
+  // },
   
   {
     title: "Portfolio Website",
     image: project3,
     description:
       "A personal portfolio website showcasing projects, skills, and contact information.",
-    technologies: ["HTML", "CSS", "React", "tailwindcss"],
+    technologies: ["React.js, Node.js, Express.js, MongoDB, Framer Motion"],
   },
   {
-    title: "Fruitables",
+    title: "Real-estate website",
     image: project4,
     description:
-      "A platform forFresh, high-quality fruits delivered to your doorstep with convenience and care",
-    technologies: ["HTML", "CSS","javascript"],
+      "It is a responsive real-time property listing and management platform that includes features like, dynamic property listings, secure user authentication, and real-time data synchronization.",
+    technologies: ["React.js, Node.js, Express.js, MongoDB, Auth0"],
   },
 ];
 
