@@ -10,24 +10,37 @@ export const ABOUT_TEXT = `I am a dedicated and versatile full stack developer w
 
 
 export const PROJECTS = [
-  // {
-  //   title: "E-Commerce Website",
-  //   image: project1,
-  //   description:
-  //     "A fully functional e-commerce website with features like product listing, shopping cart, and user authentication.",
-  //   technologies: ["React.js, Node.js, Express.js, MongoDB"],
-  // },
+ {
+  title: "Personal Portfolio Website",
+  image: project2,
+  description:
+    "A fully responsive portfolio site built to showcase my projects, technical skills, and professional journey. Features smooth scroll animations, dark/light mode toggle, and a contact form integrated with EmailJS for direct inquiries.",
+  liveDemo: "https://akhiii-portfolio.netlify.app",
+  repo: "https://github.com/akhilsaji/akhiii-portfolio",
+  technologies: [
+    "React.js",
+    "Tailwind CSS",
+    "Framer Motion"
+  ],
+  highlights: [
+    "Implemented dark/light mode with persistent user preference via localStorage.",
+    "Animated section entrances and hover effects using Framer Motion.",
+    "Optimized images and code-splitting for sub-1 second First Contentful Paint.",
+    "Deployed on Netlify with automated CI/CD from GitHub."
+  ]
+},
+
+  {
+    title: "E-Commerce Website",
+    image: project1,
+    description:
+      "A full-stack web app for buying and selling clothes online. Users can browse apparel, filter by size or category, view product details, and place secure orders. Admins can manage inventory, track orders, and analyze sales. Built with a modern, responsive UI for a smooth fashion shopping experience.",
+    technologies: ["React.js, Node.js, Express.js, MongoDB, React Router DOM, React Testing Library"],
+  },
   
   {
-    title: "Portfolio Website",
-    image: project3,
-    description:
-      "A personal portfolio website showcasing projects, skills, and contact information.",
-    technologies: ["React.js, Node.js, Express.js, MongoDB, Framer Motion"],
-  },
-  {
     title: "Real-estate website",
-    image: project4,
+    image: project3,
     description:
       "It is a responsive real-time property listing and management platform that includes features like, dynamic property listings, secure user authentication, and real-time data synchronization.",
     technologies: ["React.js, Node.js, Express.js, MongoDB, Auth0"],
